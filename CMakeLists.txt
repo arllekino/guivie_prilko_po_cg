@@ -16,8 +16,13 @@ set(GLFW_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(glfw)
 
 find_package(OpenGL REQUIRED)
+find_package(glm REQUIRED)
 
 # include_directories(glad/include)
-# add_library(GL
 
 add_subdirectory(Lab3/Asteroids)
+add_subdirectory(Lab4/RhombicTriacontahedron)
+add_subdirectory(Lab5/Arcanoid)
+
+add_subdirectory(lab7/canabola)
+add_subdirectory(lab7/chinaFlag)

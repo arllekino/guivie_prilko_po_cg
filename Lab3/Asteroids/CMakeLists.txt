@@ -9,10 +9,12 @@ add_executable(asteroids main.cpp
         Entity/Particle.h
         GameModel.h
         GameViewModel.h
-        ../../Utils/Random.h
-        ../../Utils/miniaudio.cpp
-        ../../Utils/miniaudio.h
+        ../../Utils/Random/Random.h
+        ../../Utils/Audio/miniaudio.cpp
+        ../../Utils/Audio/miniaudio.h
         AudioManager.h
+        ../../Utils/Graphics/Core/PrimitiveType.h
+        ../../Utils/Graphics/Mesh.h
 )
 
 target_link_libraries(asteroids
